@@ -1,0 +1,111 @@
+body {
+  font-family: "Prompt", sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0a2f5c;
+  color: #fff;
+  padding: 10px 20px;
+}
+header .logo {
+  height: 50px;
+}
+header nav a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 20px;
+  background: #f5faff;
+}
+.hero-text {
+  max-width: 50%;
+}
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  color: #0a2f5c;
+}
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+.hero img {
+  max-width: 45%;
+  border-radius: 10px;
+}
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+.bg-light {
+  background: #f9f9f9;
+}
+.bg-dark {
+  background: #0a2f5c;
+  color: #fff;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  flex: 1;
+}
+.card h3 {
+  color: #0a2f5c;
+}
+.card .price {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #e63946;
+}
+.reviews {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.review {
+  max-width: 250px;
+}
+.review img {
+  width: 100%;
+  border-radius: 10px;
+}
+.btn {
+  display: inline-block;
+  background: #e63946;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+.btn:hover {
+  background: #b32d38;
+}
+footer {
+  text-align: center;
+  background: #021f3d;
+  color: #fff;
+  padding: 15px;
+  margin-top: 20px;
+}
